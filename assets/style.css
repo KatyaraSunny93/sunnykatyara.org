@@ -173,6 +173,7 @@ section { position: relative; padding: 110px 0; }
 /* ---------- lists and cards */
 .ticks { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; }
 .ticks li { padding: 20px 0 20px 34px; position: relative; border-top: 1px solid var(--line); font-size: 18px; }
+.ticks li small { display: block; color: var(--muted); font-size: 15px; margin-top: 4px; }
 .ticks li::before { content: ""; position: absolute; left: 0; top: 32px; width: 16px; height: 2px; background: var(--accent); }
 details.story { margin-top: 48px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
 details.story summary { cursor: pointer; padding: 22px 26px; font-weight: 650; list-style: none; display: flex; justify-content: space-between; align-items: center; }
